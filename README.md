@@ -20,9 +20,6 @@ My background combines research and applied work: an M.Sc. in Software Engineeri
 | [sigma-binary](https://github.com/mostafa-ja/sigma-binary) | Code for my Elsevier paper: σ-binary, an adversarial attack for ML-based malware detectors, with a 94.6% success rate against the strongest published defence |
 | [pre-thesis-adversarial-ml](https://github.com/mostafa-ja/pre-thesis-adversarial-ml) | The work before the paper: the notebooks behind my thesis — data, detectors, attacks, defences, and the evaluation that produced σ-binary |
 | [Adversarial-LLM-Attacks](https://github.com/mostafa-ja/Adversarial-LLM-Attacks) | σ-binary transferred to LLMs: adversarial suffix attacks on aligned models, with an executed, reproducible notebook |
-| [LLM_from_scratch](https://github.com/mostafa-ja/LLM_from_scratch) | A GPT-2-style language model and its tokenizer, implemented from scratch in PyTorch — the fundamentals, not just the APIs |
-| [Log_Anomaly_Detection](https://github.com/mostafa-ja/Log_Anomaly_Detection) | Deep-learning anomaly detection over system logs |
-| [Transformers](https://github.com/mostafa-ja/Transformers) | Transformer architectures studied end to end: a from-scratch implementation, Vision Transformers, fine-tuning, and self-supervised federated learning |
 
 ## 🔭 Currently building
 
